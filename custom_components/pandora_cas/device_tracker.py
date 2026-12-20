@@ -11,8 +11,7 @@ from typing import Mapping, Any, TYPE_CHECKING
 import homeassistant.helpers.config_validation as cv
 import voluptuous as vol
 from haversine import haversine, Unit
-from homeassistant.components.device_tracker import ENTITY_ID_FORMAT, SourceType
-from homeassistant.components.device_tracker.config_entry import TrackerEntity
+from homeassistant.components.device_tracker import ENTITY_ID_FORMAT, SourceType, TrackerEntity
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import EVENT_STATE_CHANGED, ATTR_DEVICE_ID, ATTR_ID
 from homeassistant.core import HomeAssistant, State, Context, ServiceCall
