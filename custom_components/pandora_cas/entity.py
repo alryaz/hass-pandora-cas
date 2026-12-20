@@ -245,7 +245,6 @@ class BasePandoraCASEntity(Entity):
             manufacturer="Pandora",
             model=d.model,
             sw_version=sw_version,
-            via_device=(DOMAIN, str(d.device_id)),
         )
 
 
